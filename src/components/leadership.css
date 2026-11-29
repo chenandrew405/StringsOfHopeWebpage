@@ -28,7 +28,7 @@
   padding: 0;
   overflow: hidden;
   text-align: left;
-  color: var(--pine);
+  color: var(--text-brown);
   background: #f1f1e8;
   border: 1px solid #e3e5dc;
   border-radius: 12px;
@@ -76,7 +76,7 @@
 }
 
 .leadership-card-role {
-  color: #63705f;
+  color: var(--muted);
   font-size: 12px;
   font-weight: 500;
   line-height: 1.6;
@@ -90,7 +90,7 @@
   border: 0;
   border-radius: 16px;
   background: var(--cream);
-  color: var(--pine);
+  color: var(--text-brown);
   box-shadow: 0 24px 100px #102c2850;
 }
 
@@ -115,14 +115,14 @@
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid #dce1d6;
+  border: 1px solid var(--text-brown);
   border-radius: 50%;
-  color: var(--pine);
-  background: #faf9f5f5;
+  color: #fff;
+  background: var(--text-brown);
 }
 
 .leadership-dialog-close:hover {
-  background: #e7ebdf;
+  background: var(--button-brown-hover);
 }
 
 .leadership-full-portrait {
@@ -162,14 +162,14 @@
 .leadership-bio-role {
   font-size: 12px;
   font-weight: 600;
-  color: #64785d;
+  color: var(--muted);
   padding-bottom: 23px;
   margin-bottom: 23px;
   border-bottom: 1px solid var(--line);
 }
 
 .leadership-bio-text p {
-  color: #626e62;
+  color: var(--muted);
   font-size: 14px;
   line-height: 1.85;
   margin-bottom: 16px;
