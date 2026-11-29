@@ -1,0 +1,141 @@
+.page-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-block: 30px 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.about-photo-wrap > img {
+  width: 100%;
+  height: auto;
+}
+
+.primary-navigation > a[aria-current="page"] {
+  font-weight: 700;
+}
+
+.page-breadcrumb a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--pine);
+}
+
+.page-breadcrumb a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.detail-page > .about,
+.detail-page > .schedule-section,
+.detail-page > .gallery-section {
+  padding-top: 48px;
+}
+
+.detail-page:has(.gallery-section) {
+  background: #f6f5ee;
+}
+
+.detail-page:has(.schedule-section) {
+  background: #fffefb;
+}
+
+.about-preview {
+  gap: 75px;
+  padding-block: 68px;
+}
+
+.about-preview .about-visual {
+  padding: 0;
+}
+
+.about-preview .about-photo-wrap > img {
+  aspect-ratio: 1.65;
+}
+
+.about-preview .text-link {
+  margin-top: 12px;
+}
+
+.schedule-preview,
+.gallery-preview {
+  padding-block: 64px;
+}
+
+.schedule-preview .schedule-toolbar {
+  margin-top: 24px;
+  padding-bottom: 14px;
+}
+
+.schedule-preview .schedule-event {
+  padding-block: 22px;
+}
+
+.schedule-event h3 a:hover {
+  color: #a36d28;
+}
+
+.gallery-preview .gallery-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: 230px;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.gallery-preview .gallery-photo {
+  grid-column: auto;
+  grid-row: auto;
+}
+
+.page-not-found {
+  min-height: 55vh;
+  padding-block: 90px;
+}
+
+.page-not-found > p {
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .about-preview {
+    gap: 36px;
+  }
+
+  .gallery-preview .gallery-grid {
+    grid-template-rows: 190px;
+  }
+}
+
+@media (max-width: 650px) {
+  .page-breadcrumb {
+    padding-top: 22px;
+  }
+
+  .detail-page > .about,
+  .detail-page > .schedule-section,
+  .detail-page > .gallery-section {
+    padding-top: 32px;
+  }
+
+  .about-preview,
+  .schedule-preview,
+  .gallery-preview {
+    padding-block: 48px;
+  }
+
+  .about-preview {
+    gap: 28px;
+  }
+
+  .gallery-preview .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 180px 160px;
+    gap: 10px;
+  }
+
+  .gallery-preview .gallery-photo:first-child {
+    grid-column: 1 / -1;
+  }
+}

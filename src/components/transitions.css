@@ -1,0 +1,100 @@
+/* Native transitions preserve ordinary links, history, and static page routing. */
+@view-transition {
+  navigation: auto;
+}
+
+@keyframes page-arrive {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes flow-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes flow-out {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #main-content {
+    view-transition-name: page-content;
+    animation: page-arrive 450ms ease-out;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
+
+  ::view-transition-old(page-content) {
+    animation: flow-out 220ms ease-in both;
+  }
+
+  ::view-transition-new(page-content) {
+    animation: flow-in 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  html:active-view-transition #main-content {
+    animation: none;
+  }
+
+  [data-flow] {
+    transition:
+      opacity 650ms ease,
+      transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-flow="pending"] {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  [data-flow="visible"],
+  [data-flow="pending"]:focus-within {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .primary-navigation.is-open {
+    animation: flow-in 220ms ease-out;
+  }
+
+  .schedule-dialog[open],
+  .join-dialog[open],
+  .leadership-dialog[open],
+  .gallery-lightbox[open] {
+    animation: flow-in 260ms ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+}
+
+@media print {
+  [data-flow] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
