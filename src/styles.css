@@ -417,11 +417,6 @@ p {
   line-height: 1;
   color: var(--muted);
 }
-.spark-one {
-  font-size: 47px;
-  right: -3px;
-  top: 0;
-}
 .spark-two {
   font-size: 30px;
   left: 29px;
@@ -932,9 +927,6 @@ p {
     margin-top: 20px;
     font-size: 9px;
   }
-  .spark-one {
-    font-size: 35px;
-  }
   .spark-two {
     display: none;
   }
@@ -1132,10 +1124,6 @@ p {
     right: 0;
     bottom: -10px;
     width: 151px;
-  }
-  .spark-one {
-    right: 6px;
-    top: 7px;
   }
   .photo-label {
     font-size: 8px;

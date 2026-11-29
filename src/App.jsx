@@ -160,9 +160,6 @@ function Hero() {
             <strong>own rhythm.</strong>
           </span>
         </div>
-        <span className="hero-spark spark-one" aria-hidden="true">
-          ✳
-        </span>
         <span className="hero-spark spark-two" aria-hidden="true">
           ✦
         </span>
